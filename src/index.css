@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* @plugin 'tailwind-scrollbar'; */
+#hide::-webkit-scrollbar{
+    display: none;
+}
+#review::-webkit-scrollbar{
+    display: none;
+}
+#scroll::-webkit-scrollbar{
+    display: none;
+}
