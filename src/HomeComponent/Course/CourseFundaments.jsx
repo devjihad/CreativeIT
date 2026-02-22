@@ -6,7 +6,7 @@ const Successe = () => {
     const [users,setuser]= useState([])
     console.log(users)
     useEffect(()=>{
-        fetch('http://localhost:5000/all-course')
+        fetch('https://creative-it-api.vercel.app/all-course')
         .then(res =>res.json())
         .then(data=> setuser(data))
         
